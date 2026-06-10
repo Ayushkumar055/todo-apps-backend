@@ -1,0 +1,24 @@
+user
+
+name
+id. primary key
+email
+password
+create_date
+last_login_time
+
+task []
+
+
+
+
+task
+
+name
+task_id primary key
+user_id ( foreign key to user )
+desc
+create_time
+deadline
+actual_complete_time
+isDeleted
